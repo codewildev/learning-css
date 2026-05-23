@@ -2,33 +2,59 @@
 
 # 🎨 Ruta del Diseño al Maestro
 
-## De Principiante Absoluto a CSS Profesional
+### De Principiante Absoluto a CSS Profesional
 
-### Estructura pedagógica organizada para evitar saturación
+Una ruta progresiva, visual y práctica para aprender CSS moderno **sin saturarte** — pensada para niños, jóvenes y adultos mayores.
 
-> Este roadmap está diseñado para niños, jóvenes y adultos mayores que desean aprender CSS moderno de forma progresiva, visual y práctica.
-
----
-
-# 🧠 Filosofía de Aprendizaje
-
-El mayor problema al aprender CSS NO es la dificultad.
-
-Es:
-
-- la sobrecarga mental,
-- la frustración visual,
-- y aprender demasiadas cosas al mismo tiempo.
-
-Por eso esta ruta se divide en 3 niveles:
+![Nivel](https://img.shields.io/badge/de-cero%20a%20pro-22c55e) ![Lenguaje](https://img.shields.io/badge/CSS3-moderno-1572b6?logo=css3&logoColor=white) ![Enfoque](https://img.shields.io/badge/enfoque-progresivo-3b82f6) ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-fbbf24) ![Licencia](https://img.shields.io/badge/licencia-MIT-8b5cf6)
 
 ---
 
-#  📝 Temario 
+## 🧠 Filosofía de aprendizaje
 
-| Nivel                                   | Lema                            | Objetivo                                             | Temario                                                                                                                                                                                                                                                                                 | Url                                                                            |
-| --------------------------------------- | ------------------------------- | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| 🟢 NIVEL 1 — CSS FUNDAMENTAL            | Aprender a caminar              | construir confianza.                                 | - pierde el miedo,<br>- entiende cómo funciona CSS,<br>- aprende a mover elementos,<br>- y logra resultados rápidos.<br><br>⚠️ En este nivel NO se enseña:<br><br>- arquitectura compleja,<br>- efectos avanzados,<br>- 3D,<br>- optimización extrema,<br>- ni APIs modernas avanzadas. | [fundamental-css.md](./level_1/fundamental-css.md)                             |
-| 🔵 NIVEL 2 — CSS INTERMEDIO Y MODERNO   | Construir interfaces reales     | pensar como frontend developer.                      | - aprende responsive real,<br>- layouts modernos,<br>- componentes,<br>- animaciones,<br>- dark mode,<br>- y proyectos completos.                                                                                                                                                       | [intermediate-and-modern-css.md](./level_2/intermediate-and-modern-css.md)     |
-| 🟣 NIVEL 3 — CSS AVANZADO Y PROFESIONAL | Pensar como arquitecto frontend | construir aplicaciones frontend modernas escalables. | - performance,<br>- arquitectura,<br>- efectos modernos,<br>- CSS avanzado,<br>- optimización,<br>- APIs modernas,<br>- y frontend visual profesional.                                                                                                                                  | [advanced-and-professional-css.md](./level_3/advanced-and-professional-css.md) |
+El mayor problema al aprender CSS **no es la dificultad**. Es la sobrecarga mental, la frustración visual y aprender demasiadas cosas al mismo tiempo.
 
+> Por eso esta ruta avanza en **3 niveles**. Cada uno construye sobre el anterior, y nada se enseña antes de tiempo.
+
+|Nivel|Lema|Meta|
+|:-:|---|---|
+|🟢 **1 · Fundamental**|Aprender a caminar|Construir confianza|
+|🔵 **2 · Intermedio y Moderno**|Construir interfaces reales|Pensar como frontend developer|
+|🟣 **3 · Avanzado y Profesional**|Pensar como arquitecto|Crear apps frontend escalables|
+
+---
+
+## 🟢 Nivel 1 — CSS Fundamental
+
+> **Aprender a caminar.** El objetivo es construir confianza y lograr resultados rápidos.
+
+Aquí pierdes el miedo, entiendes cómo funciona CSS, aprendes a mover elementos y ves resultados desde el primer día.
+
+**⚠️ En este nivel todavía _no_ se enseña:** arquitectura compleja, efectos avanzados, 3D, optimización extrema ni APIs modernas avanzadas. Todo a su tiempo.
+
+➡️ **[Empezar el Nivel 1](./level_1/fundamental-css.md)**
+
+---
+
+## 🔵 Nivel 2 — CSS Intermedio y Moderno
+
+> **Construir interfaces reales.** El objetivo es que empieces a pensar como un frontend developer.
+
+Aprendes responsive de verdad, layouts modernos, componentes, animaciones, dark mode y proyectos completos.
+
+➡️ **[Continuar al Nivel 2](./level_2/intermediate-and-modern-css.md)**
+
+---
+
+## 🟣 Nivel 3 — CSS Avanzado y Profesional
+
+> **Pensar como arquitecto frontend.** El objetivo es construir aplicaciones modernas y escalables.
+
+Dominas performance, arquitectura, efectos modernos, optimización, APIs modernas y el acabado visual de un profesional.
+
+➡️ **[Avanzar al Nivel 3](./level_3/advanced-and-professional-css.md)**
+
+---
+### ¿Listo para empezar? Tu primer paso es el [Nivel 1](https://claude.ai/chat/level_1/fundamental-css.md) 🟢
+
+_Avanza a tu propio ritmo. No hay prisa, hay progreso._
